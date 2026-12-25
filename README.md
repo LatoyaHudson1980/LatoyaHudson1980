@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey all, I'm LatoyaHudson1980 👋
 
-<!--
-**LatoyaHudson1980/LatoyaHudson1980** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · C#
 
-Here are some ideas to get you started:
+Yo! Platform engineer • 3D printing • TypeScript & Node.js • Portuguese & Estonian 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**These days:** Learning Dart and Zig; Exploring Linux; Building a game prototype.
+
+**Languages:** Native Romanian, fluent Lithuanian
+
+**Off-screen:** Enjoys hot sauce and baking bread. Trying to keep the plants alive.
+
+**Things I'm into:** CLI design, developer tooling and APIs
